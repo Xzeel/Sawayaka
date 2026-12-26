@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "sawayaka",
+  "version": "${version}",
+  "name": "Sawayaka",
+  "description": "Immersive ambient effects sparks, dust, magic, snores, heartbeats and more. Client-side only.\n§e[!] §cIf you find any bugs, please report them to us on the Sawayaka GitHub page.",
+  "authors": ["XzeelArcadia", "Lumistra Labs"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/${modrinth_slug}",
+    "sources": "https://github.com/Xzeel/Sawayaka",
+    "issues": "https://github.com/Xzeel/Sawayaka/issues"
+  },
+  "license": "GPL-3.0",
+  "icon": "assets/sawayaka/icon.png",
+  "environment": "client",
+  "accessWidener": "sawayaka.classtweaker",
+  "entrypoints": {
+    "client": ["id.xzeelarcadia.sawayaka.SawayakaClient"],
+    "modmenu": ["id.xzeelarcadia.sawayaka.client.integration.SawayakaModMenu"]
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/SnnbztmqyR"
+      }
+    },
+    "sawayaka": {
+      "modrinth": "${modrinth_slug}"
+    }
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "supplementaries": "*"
+  }
+}

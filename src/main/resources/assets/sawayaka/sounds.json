@@ -1,0 +1,32 @@
+{
+  "snore": {
+    "subtitle": "subtitles.sawayaka.snore",
+    "sounds": [
+      "sawayaka:snore"
+    ]
+  },
+  "heartbeat": {
+    "subtitle": "subtitles.sawayaka.heartbeat",
+    "sounds": [
+      "sawayaka:heartbeat"
+    ]
+  },
+  "stomach_growl": {
+    "subtitle": "subtitles.sawayaka.stomach_growl",
+    "sounds": [
+      "sawayaka:stomach_growl"
+    ]
+  },
+  "spark_soft": {
+    "subtitle": "subtitles.sawayaka.spark_soft",
+    "sounds": [
+      "sawayaka:spark_soft"
+    ]
+  },
+  "ui_click": {
+    "sounds": [
+      "sawayaka:ui_click"
+    ],
+    "subtitle": "subtitles.sawayaka.ui_click"
+  }
+}
