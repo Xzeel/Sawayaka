@@ -1,19 +1,38 @@
-# Sawayaka
+<p align="center">
+  <img src=".github/assets/sawayaka.png" width="256" alt="Sawayaka Logo">
+</p>
 
-Sawayaka is a client-side Fabric mod for Minecraft 26.3 that layers small ambient details onto ordinary moments in the world. Fire throws soft sparks. Sleeping players and villagers show quiet Z particles. Slimes leave a visible trail. Dropped items keep a looping glow until someone picks them up. Portals pull sparkle inward without smoke. Low health and low hunger add restrained audio cues. The goal is a world that feels slightly more alive, without changing gameplay rules or requiring a server install.
+<h1 align="center">Sawayaka</h1>
+<p align="center"><em>Immersive ambient effects sparks, dust, magic, snores, heartbeats and more.</em></p>
+
+<p align="center">
+  <img src="https://shieldcn.dev/badge/Version-v1.1.0-5EEAD4.svg" alt="Version">
+  <img src="https://shieldcn.dev/github/Xzeel/Sawayaka/downloads.svg?label=Downloads&color=5EEAD4" alt="Downloads">
+  <img src="https://shieldcn.dev/github/Xzeel/Sawayaka/stars.svg?label=Stars&color=5EEAD4" alt="Stars">
+  <img src="https://shieldcn.dev/github/Xzeel/Sawayaka/license.svg?label=License&color=5EEAD4" alt="License">
+  <img src="https://shieldcn.dev/badge/Loader-Fabric.svg?color=5EEAD4" alt="Loader">
+</p>
+
+<div align="center">
+
+**Sawayaka** is a client-side Fabric mod for Minecraft 26.3 that layers small ambient details onto ordinary moments in the world. Fire throws soft sparks. Sleeping players and villagers show quiet Z particles. Slimes leave a visible trail. Dropped items keep a looping glow until someone picks them up. Portals pull sparkle inward without smoke. Low health and low hunger add restrained audio cues. The goal is a world that feels slightly more alive, without changing gameplay rules or requiring a server install.
 
 The mod ships with built-in sounds, a custom glass-blur settings UI, and English plus Indonesian strings you can switch from the config panel.
 
+The name **Sawayaka** (**さわやか**) comes from **Japanese** and means “fresh”, “refreshing”, or “crisp”. reflecting the mod philosophy of light, clean, and pleasant ambient details.
+
+</div>
+
 ## What it adds
 
-**Environment and blocks**
+**Environment and Blocks**
 - Sparks on fire, campfires, candles, and torches
 - Soft dust from glowstone and redstone blocks
 - Updated smoke treatment closer to modern campfire style
 - Portal sparkle on ready End portals and active Nether portals, drawn toward the center
 - Ender eye related sparkle near portal frames
 
-**Entities and items**
+**Entities and Items**
 - Slime trails that read clearly at normal play distance
 - Magic particles around Allay and Vex
 - Fluff when a sheep is sheared
@@ -55,7 +74,7 @@ Effects respect culling and distance limits. Environment particles are rate-limi
 
 ## Authors and license
 
-Authors : XzeelArcadia and Lumistra Labs  
-License : GPL-3.0
+Authors : **XzeelArcadia** and **Lumistra Labs**  
+License : [**GNU General Public License v3.0 (GPL-3.0)**](LICENSE)
 
 Inspired by Subtle Effects and Aurae, built as a focused Fabric-only alternative for 26.3 with a custom settings surface and built-in audio.
