@@ -3,7 +3,7 @@
   "id": "sawayaka",
   "version": "${version}",
   "name": "Sawayaka",
-  "description": "Immersive ambient effects sparks, dust, magic, snores, heartbeats and more. Client-side only.\n§e[!] §cIf you find any bugs, please report them to us on the Sawayaka GitHub page.",
+  "description": "Immersive ambient effects sparks, dust, magic, snores, heartbeats and more. Client-side only.\n\n§e[!] §cIf you find any bugs, please report them to us on the Sawayaka GitHub page.",
   "authors": ["XzeelArcadia", "Lumistra Labs"],
   "contact": {
     "homepage": "https://modrinth.com/mod/${modrinth_slug}",
@@ -21,7 +21,7 @@
   "custom": {
     "modmenu": {
       "links": {
-        "modmenu.discord": "https://discord.gg/SnnbztmqyR"
+        "modmenu.discord": "https://discord.gg/UF8dSpCkFa"
       }
     },
     "sawayaka": {

@@ -127,8 +127,8 @@ final class SettingsCatalog {
                 new SettingRow.Note("about_mod", List.of(version)),
                 new SettingRow.Note("about_authors", List.of()),
                 new SettingRow.Note("about_license", List.of()),
-                link("donate", "sawayaka.button.donate", "https://saweria.co/XzeelArcadia"),
-                link("discord", "sawayaka.button.discord", "https://discord.gg/SnnbztmqyR"),
+                link("donate", "sawayaka.button.donate", "https://sociabuzz.com/xzeelarcadia"),
+                link("discord", "sawayaka.button.discord", "https://discord.gg/UF8dSpCkFa"),
                 link("report_bug", "sawayaka.button.report", "https://github.com/Xzeel/Sawayaka/issues"),
                 link("subtle_effects", "sawayaka.button.open", "https://github.com/MincraftEinstein/SubtleEffects"),
                 link("aurae", "sawayaka.button.open", "https://github.com/ChorusTeam/Aurae"));
