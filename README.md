@@ -6,7 +6,7 @@
 <p align="center"><em>Immersive ambient effects sparks, dust, magic, snores, heartbeats and more.</em></p>
 
 <p align="center">
-  <img src="https://shieldcn.dev/badge/Version-v1.1.0-5EEAD4.svg" alt="Version">
+  <a href="https://github.com/Xzeel/Sawayaka/releases"><img src="https://shieldcn.dev/github/Xzeel/Sawayaka/release.svg?label=Release&color=5EEAD4" alt="Releases"></a>
   <img src="https://shieldcn.dev/github/Xzeel/Sawayaka/downloads.svg?label=Downloads&color=5EEAD4" alt="Downloads">
   <img src="https://shieldcn.dev/github/Xzeel/Sawayaka/stars.svg?label=Stars&color=5EEAD4" alt="Stars">
   <img src="https://shieldcn.dev/github/Xzeel/Sawayaka/license.svg?label=License&color=5EEAD4" alt="License">
